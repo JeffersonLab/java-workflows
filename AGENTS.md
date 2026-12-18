@@ -189,8 +189,11 @@ the pull request's required checks.
 
 - Changelog eligibility/types and Breaking trailers: unused. Releases use GitHub's generated
   release notes, not commit-trailer changelogs.
-- Milestones and issue status labels: unused. If the maintainer uses an organization project
-  as a queue, report opened PRs/issues for them to add.
+- Milestones: unused.
+- Queue: the period's GitHub organization project. A scheduled job adds issues labeled
+  `source::ai`, and pull requests with that label and no linked issue. Label what you open;
+  don't ask the person to add it.
+- Issue status: unused.
 - Preserve compatibility of reusable workflow inputs, defaults, outputs, required secrets
   and permissions within a major version. Describe consumer migration steps for incompatible
   changes in the PR. Keep the README's usage examples consistent with workflow changes.
